@@ -1,0 +1,18 @@
+{
+  "name": "MAIN pool buy_ratio_h24>=0.50 AND volume_to_market_cap_h24>=0.04",
+  "metric_set_label": "MAIN",
+  "group": "pool",
+  "conditions": [
+    {
+      "field": "buy_ratio_h24",
+      "op": ">=",
+      "value": 0.50
+    },
+    {
+      "field": "volume_to_market_cap_h24",
+      "op": ">=",
+      "value": 0.04
+    }
+  ],
+  "frozen_at": "2026-12-01T20:14:19Z"
+}
